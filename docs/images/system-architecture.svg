@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101827"/><stop offset="1" stop-color="#172b3d"/></linearGradient>
+    <style>
+      .title{font:700 34px Arial,sans-serif;fill:#f4f7fb}.sub{font:18px Arial,sans-serif;fill:#b9c8d8}
+      .head{font:700 19px Arial,sans-serif;fill:#f7fbff}.body{font:16px Arial,sans-serif;fill:#d9e4ef}
+      .note{font:14px Arial,sans-serif;fill:#a9bacb}.line{stroke:#82c8ff;stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round}
+      .box{fill:#20364b;stroke:#4f7897;stroke-width:2}.accent{fill:#203e45;stroke:#60bca6;stroke-width:2}
+      .planned{fill:#302f42;stroke:#9b8bc8;stroke-width:2;stroke-dasharray:8 6}
+    </style>
+  </defs>
+  <rect width="1200" height="700" rx="24" fill="url(#bg)"/>
+  <text x="60" y="70" class="title">STM32 Robot Motor Node</text>
+  <text x="60" y="106" class="sub">Conceptual system architecture · capabilities shown are planned unless noted otherwise</text>
+  <rect x="60" y="160" width="250" height="120" rx="16" class="box"/>
+  <text x="185" y="198" text-anchor="middle" class="head">Robot / Host</text>
+  <text x="185" y="230" text-anchor="middle" class="body">Setpoints · commands</text>
+  <text x="185" y="255" text-anchor="middle" class="body">Telemetry · diagnostics</text>
+  <rect x="375" y="145" width="450" height="390" rx="20" class="accent"/>
+  <text x="600" y="185" text-anchor="middle" class="head">STM32 Cortex-M4</text>
+  <text x="600" y="214" text-anchor="middle" class="note">Firmware controller</text>
+  <rect x="410" y="245" width="180" height="95" rx="12" class="box"/>
+  <text x="500" y="280" text-anchor="middle" class="head">Drivers / HAL</text>
+  <text x="500" y="310" text-anchor="middle" class="body">GPIO · UART · ADC</text>
+  <rect x="610" y="245" width="180" height="95" rx="12" class="box"/>
+  <text x="700" y="280" text-anchor="middle" class="head">RTOS Tasks</text>
+  <text x="700" y="310" text-anchor="middle" class="body">Scheduling · queues</text>
+  <rect x="410" y="375" width="180" height="105" rx="12" class="planned"/>
+  <text x="500" y="412" text-anchor="middle" class="head">Control Logic</text>
+  <text x="500" y="442" text-anchor="middle" class="body">PID · limits</text>
+  <text x="500" y="465" text-anchor="middle" class="note">Planned</text>
+  <rect x="610" y="375" width="180" height="105" rx="12" class="planned"/>
+  <text x="700" y="412" text-anchor="middle" class="head">Safety / Diagnostics</text>
+  <text x="700" y="442" text-anchor="middle" class="body">Fault monitor</text>
+  <text x="700" y="465" text-anchor="middle" class="note">Planned</text>
+  <rect x="890" y="160" width="250" height="120" rx="16" class="box"/>
+  <text x="1015" y="198" text-anchor="middle" class="head">Motor Driver</text>
+  <text x="1015" y="230" text-anchor="middle" class="body">PWM / enable</text>
+  <text x="1015" y="255" text-anchor="middle" class="body">Current · position feedback</text>
+  <rect x="890" y="390" width="250" height="105" rx="16" class="planned"/>
+  <text x="1015" y="428" text-anchor="middle" class="head">Interfaces</text>
+  <text x="1015" y="458" text-anchor="middle" class="body">CAN · RS-485 / Modbus</text>
+  <text x="1015" y="480" text-anchor="middle" class="note">Planned</text>
+  <path d="M310 220 H365 V290 H405" class="line"/><path d="M590 292 H605" class="line"/>
+  <path d="M500 340 V370" class="line"/><path d="M700 340 V370" class="line"/>
+  <path d="M795 292 H850 V220 H880" class="line"/>
+  <path d="M825 450 H880" class="line"/>
+  <path d="M1015 280 V380" class="line"/>
+  <text x="60" y="620" class="note">Status: early bring-up · P1 implemented, bench verification pending · P2–P12 planned</text>
+  <text x="60" y="650" class="note">Diagram is an engineering concept, not a validated hardware block diagram.</text>
+</svg>
