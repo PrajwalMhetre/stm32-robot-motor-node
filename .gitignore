@@ -1,0 +1,5 @@
+build/
+*.su
+*.map
+*.hex
+*.bin

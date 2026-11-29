@@ -1,0 +1,15 @@
+name: Host unit tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  unit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Configure
+        run: cmake -S tests/unit -B build/unit -G Ninja
+      - name: Build and test
+        run: cmake --build build/unit && ctest --test-dir build/unit --output-on-failure
