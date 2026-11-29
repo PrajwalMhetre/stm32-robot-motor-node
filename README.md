@@ -31,6 +31,18 @@ The capabilities above describe the project scope. They are not all implemented 
 
 Update this table as work is implemented and verified. A feature should be marked complete only after its acceptance criteria and corresponding test evidence are recorded.
 
+## Visual overview
+
+### System architecture
+
+![STM32 Robot Motor Node system architecture](docs/images/system-architecture.svg)
+
+### Control and feedback flow
+
+![Conceptual control and feedback data flow](docs/images/control-feedback-flow.svg)
+
+> These are conceptual engineering illustrations of the intended design, not screenshots or measured results from a completed hardware implementation. Dashed blocks indicate planned functionality.
+
 ## System concept
 
 The intended node is a real-time controller between a host / robot supervisory system and motor-drive hardware.
