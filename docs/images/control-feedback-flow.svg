@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101827"/><stop offset="1" stop-color="#172b3d"/></linearGradient>
+    <style>
+      .title{font:700 34px Arial,sans-serif;fill:#f4f7fb}.sub{font:18px Arial,sans-serif;fill:#b9c8d8}
+      .head{font:700 20px Arial,sans-serif;fill:#f7fbff}.body{font:16px Arial,sans-serif;fill:#d9e4ef}
+      .note{font:14px Arial,sans-serif;fill:#a9bacb}.edge{stroke:#82c8ff;stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round}
+      .box{fill:#20364b;stroke:#4f7897;stroke-width:2}.safe{fill:#203e45;stroke:#60bca6;stroke-width:2}.planned{fill:#302f42;stroke:#9b8bc8;stroke-width:2;stroke-dasharray:8 6}
+    </style>
+  </defs>
+  <rect width="1200" height="650" rx="24" fill="url(#bg)"/>
+  <text x="60" y="70" class="title">Control &amp; Feedback Data Flow</text>
+  <text x="60" y="106" class="sub">Intended runtime sequence · implementation and hardware validation are in progress</text>
+  <rect x="70" y="165" width="220" height="105" rx="16" class="box"/>
+  <text x="180" y="205" text-anchor="middle" class="head">Sensor Inputs</text>
+  <text x="180" y="235" text-anchor="middle" class="body">ADC / encoder / GPIO</text>
+  <rect x="350" y="165" width="220" height="105" rx="16" class="box"/>
+  <text x="460" y="205" text-anchor="middle" class="head">Acquire &amp; Validate</text>
+  <text x="460" y="235" text-anchor="middle" class="body">DMA · range checks</text>
+  <rect x="630" y="165" width="220" height="105" rx="16" class="planned"/>
+  <text x="740" y="205" text-anchor="middle" class="head">Control Task</text>
+  <text x="740" y="235" text-anchor="middle" class="body">PID · command limits</text>
+  <rect x="910" y="165" width="220" height="105" rx="16" class="planned"/>
+  <text x="1020" y="205" text-anchor="middle" class="head">Motor Output</text>
+  <text x="1020" y="235" text-anchor="middle" class="body">PWM / driver enable</text>
+  <path d="M290 217 H340 M570 217 H620 M850 217 H900" class="edge"/>
+  <path d="M1020 270 V350 H180 V280" class="edge"/>
+  <text x="600" y="335" text-anchor="middle" class="note">Feedback loop (conceptual)</text>
+  <rect x="350" y="405" width="220" height="100" rx="16" class="safe"/>
+  <text x="460" y="445" text-anchor="middle" class="head">Fault Supervision</text>
+  <text x="460" y="475" text-anchor="middle" class="body">Watchdog · timeout</text>
+  <rect x="630" y="405" width="220" height="100" rx="16" class="safe"/>
+  <text x="740" y="445" text-anchor="middle" class="head">Safe State</text>
+  <text x="740" y="475" text-anchor="middle" class="body">Disable / bounded output</text>
+  <path d="M740 270 V385 H460 V395 M570 455 H620" class="edge"/>
+  <text x="60" y="585" class="note">Dashed blocks represent planned functionality. Safe-state behavior must be defined and verified on the target hardware.</text>
+  <text x="60" y="615" class="note">No measured motor response, scope trace, or bench result is represented in this illustration.</text>
+</svg>
